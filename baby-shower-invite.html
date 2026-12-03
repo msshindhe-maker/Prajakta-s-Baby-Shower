@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Baby Shower · Prajakta &amp; Manjunath</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&amp;family=Nunito:wght@400;600;700&amp;display=swap">
+<style>
+:root{--bg:#fff8e4;--card:#fffdf5;--text:#4a3510;--muted:#8a6f3a;--peach:#ffeaa8;--pink:#f6d98a;--rose:#9a6a00;--rose2:#d4a937;--line:#ecd69a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1e1708;--card:#2d2310;--text:#fbefc9;--muted:#cdb57a;--peach:#5a4510;--pink:#7a5c14;--rose:#f0c75a;--rose2:#c9a13f;--line:#4a3a15;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1e1708;--card:#2d2310;--text:#fbefc9;--muted:#cdb57a;--peach:#5a4510;--pink:#7a5c14;--rose:#f0c75a;--rose2:#c9a13f;--line:#4a3a15;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--text);font-family:Nunito,system-ui,sans-serif;line-height:1.5;overflow:hidden}
+h1,h2,.serif{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;margin:0}
+/* Indian border */
+.fr{position:fixed;z-index:9;pointer-events:none;background-color:var(--bg);background-repeat:repeat}
+.fr.t,.fr.b{left:0;right:0;height:28px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='28' viewBox='0 0 48 28' fill='none' stroke='%23c9a227' stroke-width='1.4'%3E%3Cpath d='M0 3H48M0 25H48'/%3E%3Cpath d='M24 7C33 7 37 14 31 19C27 22 21 20 21 16C21 13 24 12 25 14'/%3E%3Ccircle cx='8' cy='14' r='2' fill='%23c9a227'/%3E%3Ccircle cx='40' cy='14' r='2' fill='%23c9a227'/%3E%3C/svg%3E");background-repeat:repeat-x}
+.fr.l,.fr.r{top:env(safe-area-inset-top,0px);bottom:env(safe-area-inset-bottom,0px);width:28px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='48' viewBox='0 0 28 48' fill='none' stroke='%23c9a227' stroke-width='1.4'%3E%3Cpath d='M3 0V48M25 0V48'/%3E%3Cpath d='M7 24C7 33 14 37 19 31C22 27 20 21 16 21C13 21 12 24 14 25'/%3E%3Ccircle cx='14' cy='8' r='2' fill='%23c9a227'/%3E%3Ccircle cx='14' cy='40' r='2' fill='%23c9a227'/%3E%3C/svg%3E");background-repeat:repeat-y}
+.fr.t{top:env(safe-area-inset-top,0px)}.fr.b{bottom:env(safe-area-inset-bottom,0px)}.fr.l{left:0}.fr.r{right:0}
+.fr.c{width:28px;height:28px;z-index:10;background-repeat:no-repeat;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28' viewBox='0 0 28 28' fill='none' stroke='%23c9a227' stroke-width='1.4'%3E%3Ccircle cx='14' cy='14' r='9'/%3E%3Ccircle cx='14' cy='14' r='3' fill='%23c9a227'/%3E%3Ccircle cx='14' cy='3' r='1.8' fill='%23c9a227'/%3E%3Ccircle cx='14' cy='25' r='1.8' fill='%23c9a227'/%3E%3Ccircle cx='3' cy='14' r='1.8' fill='%23c9a227'/%3E%3Ccircle cx='25' cy='14' r='1.8' fill='%23c9a227'/%3E%3C/svg%3E")}
+.c1{top:env(safe-area-inset-top,0px);left:0}.c2{top:env(safe-area-inset-top,0px);right:0}.c3{bottom:env(safe-area-inset-bottom,0px);left:0}.c4{bottom:env(safe-area-inset-bottom,0px);right:0}
+/* deck */
+.deck{display:flex;height:100%;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
+.deck::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;overflow-y:auto;display:flex;padding:44px 40px 110px;background:radial-gradient(circle at 50% 0,var(--peach),transparent 60%)}
+.in{margin:auto;width:100%;max-width:460px;text-align:center;opacity:0;transform:translateY(14px);transition:opacity .7s,transform .7s}
+.slide.on .in{opacity:1;transform:none}
+.eyebrow{letter-spacing:.25em;text-transform:uppercase;font-size:.75rem;color:var(--rose);font-weight:700}
+h1{font-size:clamp(2.5rem,12vw,3.4rem);line-height:1.05;margin:8px 0;background:linear-gradient(110deg,#a67c00,#f7de83 40%,#b8860b 60%,#f7de83);background-size:200% 100%;animation:shine 6s linear infinite;-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:2rem;color:var(--rose);margin-bottom:6px}
+.sub{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:1.35rem;color:var(--muted)}
+p{margin:8px 0}
+.card{background:var(--card);border-radius:26px;padding:18px;border:1px solid var(--line);box-shadow:0 10px 28px rgba(184,134,11,.14);text-align:left}
+.btn{appearance:none;border:0;border-radius:999px;padding:12px 20px;font:700 .95rem Nunito,sans-serif;cursor:pointer;text-decoration:none;display:inline-block;background:linear-gradient(120deg,#f3d27a,#b8860b);color:#3b2a05;margin:4px 3px}
+.btn.alt{background:transparent;color:var(--rose);border:2px solid var(--rose2)}
+.btn:active{transform:scale(.96)}
+.hint{color:var(--muted);font-size:.9rem;animation:pulse 2s infinite}
+@keyframes pulse{50%{opacity:.45}}
+/* gift */
+.gift{position:relative;width:170px;height:150px;border:0;background:none;cursor:pointer;margin:6px auto 10px;display:block;animation:float 3s ease-in-out infinite}
+.gift .box{position:absolute;bottom:0;left:10px;right:10px;height:100px;background:var(--card);border-radius:0 0 18px 18px;box-shadow:0 14px 30px rgba(184,134,11,.3)}
+.gift .box:after,.gift .lid:after{content:"";position:absolute;top:0;bottom:0;left:50%;width:22px;margin-left:-11px;background:linear-gradient(180deg,#f3d27a,#b8860b)}
+.gift .lid{position:absolute;bottom:92px;left:0;right:0;height:42px;background:var(--card);border-radius:14px;box-shadow:0 6px 14px rgba(184,134,11,.25);transition:transform .9s cubic-bezier(.3,1.4,.5,1),opacity .9s}
+.gift .bow{position:absolute;bottom:128px;left:50%;margin-left:-26px;width:52px;height:30px;transition:transform .9s,opacity .9s}
+.gift .bow:before,.gift .bow:after{content:"";position:absolute;top:0;width:26px;height:26px;border:5px solid #d4a937;border-radius:60% 40% 60% 40%}
+.gift .bow:before{left:0}.gift .bow:after{right:0;transform:scaleX(-1)}
+.gift.open{animation:none}.gift.open .lid{transform:translateY(-90px) rotate(-18deg);opacity:0}.gift.open .bow{transform:translateY(-100px) scale(1.3);opacity:0}
+@keyframes float{50%{transform:translateY(-8px)}}
+#reveal{opacity:0;transition:opacity 1s;max-height:0;overflow:hidden}#reveal.show{opacity:1;max-height:460px}
+/* heart */
+.heart{font-size:5.5rem;border:0;background:none;cursor:pointer;line-height:1;animation:beat 1.6s infinite}
+.heart:active{transform:scale(1.25)}
+@keyframes beat{50%{transform:scale(1.08)}}
+#wish{min-height:3.2em;font-family:"Cormorant Garamond",Georgia,serif;font-size:1.4rem;font-style:italic;color:var(--text)}
+/* pills */
+.pills{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:10px 0}
+.pill{position:relative}
+.pill input{position:absolute;opacity:0}
+.pill span,.pill button{display:inline-block;padding:9px 16px;border-radius:999px;border:2px solid var(--line);cursor:pointer;font:700 .9rem Nunito,sans-serif;background:var(--card);color:var(--text)}
+.pill input:checked+span,.pill button.sel{background:linear-gradient(120deg,var(--peach),var(--pink));border-color:var(--rose2)}
+.big{font-family:"Cormorant Garamond",Georgia,serif;font-size:4.2rem;font-weight:700;color:var(--rose);line-height:1}
+/* accordion */
+.acc{margin:10px 0;padding:0;overflow:hidden}
+.acc>button{width:100%;text-align:left;background:none;border:0;padding:16px 18px;font:inherit;color:var(--text);cursor:pointer;display:flex;gap:12px;align-items:center}
+.acc>button i{font-style:normal;font-size:1.5rem}
+.acc small{display:block;color:var(--muted)}
+.acc .more{display:none;padding:0 18px 16px}
+.acc.open .more{display:block}
+.acc>button:after{content:"＋";margin-left:auto;color:var(--rose);font-size:1.2rem}
+.acc.open>button:after{content:"－"}
+a.l{color:var(--rose)}
+/* form */
+label.f{display:block;font-weight:700;font-size:.85rem;margin:12px 0 5px;text-align:left}
+input[type=text],input[type=number],textarea{width:100%;border:2px solid var(--line);border-radius:16px;padding:11px 13px;font:inherit;background:var(--bg);color:var(--text)}
+input:focus,textarea:focus{outline:none;border-color:var(--rose2)}
+input[type=range]{width:100%;accent-color:#b8860b;touch-action:pan-y}
+.err{color:#c0495a;font-size:.85rem;min-height:1.2em}
+.poem{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.3rem;font-style:italic;min-height:9em}
+.poem div{animation:rise .8s both;margin-bottom:10px}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}}
+/* nav */
+.nav{position:fixed;z-index:11;left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom,0px) + 36px);display:flex;align-items:center;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 8px;box-shadow:0 6px 18px rgba(184,134,11,.2)}
+.nav button{border:0;background:none;color:var(--rose);font-size:1.3rem;width:32px;height:32px;border-radius:50%;cursor:pointer;padding:0}
+.nav button:disabled{opacity:.25}
+.nav .d{width:8px;height:8px;padding:0;border-radius:50%;background:var(--line);transition:all .3s}
+.nav .d.on{background:var(--rose);width:18px;border-radius:9px}
+@keyframes shine{to{background-position:-200% 0}}
+.mus{position:fixed;z-index:12;top:calc(env(safe-area-inset-top,0px) + 34px);right:34px;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);font-size:1.2rem;cursor:pointer;box-shadow:0 4px 12px rgba(184,134,11,.25);animation:pulse 2s infinite;padding:0}
+.palna{display:block;margin:6px auto}
+.sway{transform-box:view-box;transform-origin:60px 6px;animation:sway 3s ease-in-out infinite alternate}
+@keyframes sway{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
+.pill button.ok{background:#e6f4c8;border-color:#7aa32a;color:#2f4a05}
+.pill button.bad{opacity:.45}
+.qe{font-size:3rem;letter-spacing:.1em}
+.shot{width:100%;max-width:300px;border-radius:16px;border:2px solid var(--rose2);box-shadow:0 10px 24px rgba(184,134,11,.25)}
+.sm{font-size:.82rem;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="fr t"></div><div class="fr b"></div><div class="fr l"></div><div class="fr r"></div>
+<div class="fr c c1"></div><div class="fr c c2"></div><div class="fr c c3"></div><div class="fr c c4"></div>
+
+<div class="deck" id="deck">
+
+<!-- 1 cover -->
+<section class="slide on"><div class="in">
+  <div class="eyebrow">You’re invited</div>
+  <button class="gift" id="gift" aria-label="Open the gift"><span class="box"></span><span class="lid"></span><span class="bow"></span></button>
+  <div class="hint serif" id="tap" style="font-size:1.3rem">Tap the gift to open 🎁<br><span class="sm">Music will play 🎶 (mute button top right)</span></div>
+  <div id="reveal">
+    <div class="eyebrow">Baby Shower</div>
+    <h1>Prajakta &amp; Manjunath</h1>
+    <div class="sub">are expecting a little blessing</div>
+<svg class="palna" viewBox="0 0 120 110" width="130" height="119" role="img" aria-label="Golden baby cradle"><path d="M8 6H112" stroke="#b8860b" stroke-width="4" stroke-linecap="round"/><g class="sway" fill="none" stroke="#b8860b" stroke-width="2.5" stroke-linecap="round"><path d="M28 6L30 64M92 6L90 64"/><path d="M22 62Q60 108 98 62Z" fill="#f3d27a"/><circle cx="60" cy="58" r="15" fill="#ffe7c2" stroke-width="2"/><path d="M54 57q3 3 6 0M62 57q3 3 6 0M57 64q3 3 6 0" stroke="#7a5200" stroke-width="1.6"/><path d="M44 52q16-14 32 0" stroke-width="2"/><path d="M30 70Q60 100 90 70Q60 80 30 70Z" fill="#d4a937" stroke-width="2"/></g></svg>
+
+    <p class="hint" style="animation:none">Swipe or tap › to continue</p>
+  </div>
+</div></section>
+
+<!-- 2 blessings -->
+<section class="slide"><div class="in">
+  <h2>Shower them with love</h2>
+  <p>Tap the heart as many times as you like.</p>
+  <button class="heart" id="heart" aria-label="Send love">💛</button>
+  <div id="wish">&nbsp;</div>
+  <div class="hint" id="cnt" style="animation:none">Blessings so far: 0</div>
+</div></section>
+
+<!-- 3 countdown -->
+<section class="slide"><div class="in">
+  <h2>Counting down</h2>
+  <div class="big" id="big">--</div>
+  <div class="sub" id="bigl">days to go</div>
+  <div class="pills" id="units">
+    <div class="pill"><button class="sel" data-u="d">Days</button></div>
+    <div class="pill"><button data-u="h">Hours</button></div>
+    <div class="pill"><button data-u="m">Minutes</button></div>
+    <div class="pill"><button data-u="s">Seconds</button></div>
+  </div>
+  <p id="dhms" style="color:var(--muted)"></p>
+  <p class="hint" style="animation:none">Tap a unit to see the wait in it.</p>
+</div></section>
+
+<!-- 4 details -->
+<section class="slide"><div class="in">
+  <h2>The details</h2>
+  <div class="card acc open"><button><i>📅</i><span><b>When</b><small>Thursday, 31 December 2026 · 3:00 PM</small></span></button>
+    <div class="more"><a class="btn" id="gcal" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Baby%20Shower%20%E2%80%93%20Prajakta%20%26%20Manjunath&amp;dates=20261231T150000/20261231T170000&amp;ctz=Europe/Stockholm&amp;location=Skogvaktarv%C3%A4gen%202%2C%20Saltskog%20centrum%2C%20S%C3%B6dert%C3%A4lje">Add to Calendar</a><button class="btn alt" id="ics" hidden>Download .ics</button></div></div>
+  <div class="card acc"><button><i>📍</i><span><b>Where</b><small>Skogvaktarvägen 2, Saltskog centrum, Södertälje</small></span></button>
+    <div class="more"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Skogvaktarv%C3%A4gen%202%20Saltskog%20centrum%20S%C3%B6dert%C3%A4lje">Get Directions</a></div></div>
+  <div class="card acc"><button><i>💌</i><span><b>Hosted by</b><small>Manjunath</small></span></button>
+    <div class="more"><a class="btn" href="tel:+46762826814">Call</a><a class="btn alt" href="mailto:msshindhe@gmail.com">Email</a></div></div>
+  <p class="hint" style="animation:none">Tap a card to open it.</p>
+</div></section>
+
+<!-- 5 guess -->
+<section class="slide"><div class="in">
+  <h2>Boy or girl? Guess!</h2>
+  <p>It’s a surprise for all of us. Make your guess and we’ll reveal it at the party.</p>
+  <div class="pills" id="gender">
+    <label class="pill"><input type="radio" name="g" value="Boy"><span>💙 Boy</span></label>
+    <label class="pill"><input type="radio" name="g" value="Girl"><span>💛 Girl</span></label>
+  </div>
+  <div class="card">
+    <label class="f" for="wt" style="margin-top:0">Birth weight: <b id="wtv">3.4 kg</b></label>
+    <input type="range" id="wt" min="2.5" max="4.5" step="0.1" value="3.4">
+    <label class="f" for="nmg">A name you’d pick</label>
+    <input type="text" id="nmg" placeholder="Optional">
+  </div>
+  <p id="gres" style="font-weight:700;color:var(--rose);min-height:1.6em"></p>
+</div></section>
+
+<!-- quiz -->
+<section class="slide"><div class="in">
+  <h2>Emoji Quiz 🎯</h2>
+  <p class="sm">Can you decode the baby clues?</p>
+  <div class="card" style="text-align:center"><div id="qz"></div></div>
+</div></section>
+
+<!-- dash -->
+<section class="slide"><div class="in">
+  <h2>Diaper Dash ⚡</h2>
+  <p>Tap the baby as fast as you can for 10 seconds!</p>
+  <div class="sub">Time <b id="dtime">10.0s</b> · Taps <b id="dcnt">0</b></div>
+  <button class="heart" id="dtap" aria-label="Tap the baby">👶</button>
+  <div id="dmsg" style="font-weight:700;min-height:3em"></div>
+  <div class="sm" id="dbest"></div>
+</div></section>
+
+<!-- oracle -->
+<section class="slide"><div class="in">
+  <h2>Baby Oracle 🔮</h2>
+  <p>Ask the golden crystal ball what our little one will be like.</p>
+  <div class="card" id="ora" style="text-align:center;min-height:11em"><p class="hint" style="animation:none">Tap the button below…</p></div>
+  <button class="btn" id="orb">Ask the Oracle ✨</button>
+</div></section>
+
+<!-- photo booth -->
+<section class="slide"><div class="in">
+  <h2>Golden Photo Booth 📸</h2>
+  <p>Add your photo, decorate it, then share it with us.</p>
+  <img id="out" class="shot" alt="Your photo in a golden frame">
+  <div class="pills" id="stk">
+    <div class="pill"><button data-e="👑">👑</button></div><div class="pill"><button data-e="🍼">🍼</button></div><div class="pill"><button data-e="🧸">🧸</button></div><div class="pill"><button data-e="⭐">⭐</button></div><div class="pill"><button data-e="🪔">🪔</button></div><div class="pill"><button data-e="🎉">🎉</button></div>
+  </div>
+  <div>
+    <label class="btn" for="ph" style="cursor:pointer">📷 Add photo</label><input type="file" id="ph" accept="image/*" hidden>
+    <button class="btn alt" id="undo">Undo</button><button class="btn alt" id="share">Share / Save</button>
+  </div>
+  <p class="sm" id="pmsg">Tap emojis to stick them on. Your photo stays on your phone unless you share it.</p>
+</div></section>
+
+<!-- 6 note -->
+<section class="slide"><div class="in">
+  <h2>A note from us</h2>
+  <div class="card"><div class="poem" id="poem"></div></div>
+  <button class="btn" id="unfold">Tap to open our note</button>
+</div></section>
+
+<!-- 7 gifts -->
+<section class="slide"><div class="in">
+  <h2>Gifts &amp; blessings</h2>
+  <p>Your presence is the best gift. If you’d like to bring something, tap what you have in mind and we’ll add it to your RSVP.</p>
+  <div class="pills" id="bring">
+    <label class="pill"><input type="checkbox" value="Toys"><span>🧸 Toys</span></label>
+    <label class="pill"><input type="checkbox" value="Baby clothes"><span>👶 Clothes</span></label>
+    <label class="pill"><input type="checkbox" value="Books"><span>📚 Books</span></label>
+    <label class="pill"><input type="checkbox" value="Diapers and wipes"><span>🧷 Diapers</span></label>
+    <label class="pill"><input type="checkbox" value="Feeding and bath"><span>🍼 Feeding &amp; bath</span></label>
+    <label class="pill"><input type="checkbox" value="Just blessings"><span>💛 Just blessings</span></label>
+  </div>
+  <p id="bres" style="color:var(--muted);min-height:1.6em"></p>
+  <p style="font-size:.85rem;color:var(--muted)">Want gift ideas or a registry? Ask Manjunath.</p>
+</div></section>
+
+<!-- 8 rsvp -->
+<section class="slide"><div class="in">
+  <h2>RSVP</h2>
+  <div class="card">
+    <label class="f" for="nm" style="margin-top:0">Your name</label>
+    <input type="text" id="nm" autocomplete="name">
+    <label class="f">Will you attend?</label>
+    <div class="pills" style="justify-content:flex-start;margin:0">
+      <label class="pill"><input type="radio" name="a" value="Yes" checked><span>Yes, I’ll be there</span></label>
+      <label class="pill"><input type="radio" name="a" value="No"><span>Can’t make it</span></label>
+    </div>
+    <label class="f" for="gs">Guests (including you)</label>
+    <input type="number" id="gs" min="1" max="10" value="1" inputmode="numeric">
+    <label class="f" for="dt">Dietary needs</label>
+    <input type="text" id="dt" placeholder="Vegetarian, allergies, none…">
+    <label class="f" for="ms">Message to the parents</label>
+    <textarea id="ms" rows="2" placeholder="Your wishes and blessings"></textarea>
+    <p id="sum" style="font-size:.8rem;color:var(--muted)"></p>
+    <div class="err" id="err"></div>
+  </div>
+  <div style="margin-top:8px"><button class="btn" id="wa">WhatsApp</button><button class="btn alt" id="sms">Text</button><button class="btn alt" id="em">Email</button></div>
+  <div class="serif" style="font-size:1.2rem;margin-top:8px;color:var(--muted)">With love, Prajakta &amp; Manjunath 🌟</div>
+</div></section>
+
+</div>
+
+<button class="mus" id="mus" aria-label="Music on or off">🔇</button>
+<div class="nav"><button id="prev" aria-label="Previous">‹</button><span id="dots" style="display:flex;gap:5px;align-items:center"></span><button id="next" aria-label="Next">›</button></div>
+
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var PHONE="46762826814",MAIL="msshindhe@gmail.com";
+var deck=$("deck"),slides=deck.children,N=slides.length,cur=0,dots=$("dots");
+for(var i=0;i<N;i++){(function(i){var b=document.createElement("button");b.className="d";b.setAttribute("aria-label","Slide "+(i+1));b.onclick=function(){go(i)};dots.appendChild(b)})(i)}
+function upd(){for(var i=0;i<N;i++){dots.children[i].classList.toggle("on",i===cur);slides[i].classList.toggle("on",i===cur)}$("prev").disabled=cur===0;$("next").disabled=cur===N-1;sum()}
+function go(i){i=Math.max(0,Math.min(N-1,i));deck.scrollTo({left:i*deck.clientWidth,behavior:"smooth"})}
+deck.addEventListener("scroll",function(){var i=Math.round(deck.scrollLeft/deck.clientWidth);if(i!==cur){cur=i;upd()}});
+$("prev").onclick=function(){go(cur-1)};$("next").onclick=function(){go(cur+1)};
+document.addEventListener("keydown",function(e){if(/INPUT|TEXTAREA/.test(document.activeElement.tagName))return;if(e.key==="ArrowRight")go(cur+1);if(e.key==="ArrowLeft")go(cur-1)});
+
+function burst(x,y,set,n){for(var i=0;i<n;i++)(function(){var e=document.createElement("span");e.textContent=set[i%set.length];e.style.cssText="position:fixed;left:"+x+"px;top:"+y+"px;font-size:"+(16+Math.random()*14)+"px;pointer-events:none;z-index:30";document.body.appendChild(e);var dx=(Math.random()-.5)*240,dy=-80-Math.random()*180;var a=e.animate([{transform:"translate(0,0)",opacity:1},{transform:"translate("+dx+"px,"+dy+"px) rotate("+Math.random()*360+"deg)",opacity:0}],{duration:1100+Math.random()*700,easing:"ease-out"});a.onfinish=function(){e.remove()}})()}
+function center(el){var r=el.getBoundingClientRect();return[r.left+r.width/2,r.top+r.height/2]}
+
+/* 1 gift */
+$("gift").onclick=function(){if(this.classList.contains("open"))return;this.classList.add("open");var c=center(this);burst(c[0],c[1],["🌟","⭐","✨","🤍"],16);$("tap").style.display="none";music(true);setTimeout(function(){$("reveal").classList.add("show")},500)};
+
+/* 2 blessings */
+var W=["May your little one be healthy and happy.","Wishing you endless cuddles and joy.","So much love is on its way to you.","Your family is about to grow. How wonderful!","Sending blessings for every little step."],bn=0;
+$("heart").onclick=function(){bn++;var c=center(this);burst(c[0],c[1],["💛","🌟","✨","💛"],7);$("wish").textContent=W[bn%W.length];$("cnt").textContent="Blessings so far: "+bn};
+
+/* 3 countdown (31 Dec 2026, 15:00 Stockholm = 14:00 UTC) */
+var target=Date.UTC(2026,11,31,14,0,0),unit="d",L={d:"days to go",h:"hours to go",m:"minutes to go",s:"seconds to go"};
+function tick(){var d=Math.max(0,target-Date.now()),v={d:d/864e5,h:d/36e5,m:d/6e4,s:d/1e3};
+ if(d===0){$("big").textContent="🎉";$("bigl").textContent="Today is the day!";$("dhms").textContent="";return}
+ $("big").textContent=Math.floor(v[unit]).toLocaleString("en-US");$("bigl").textContent=L[unit];
+ $("dhms").textContent=Math.floor(d/864e5)+" days · "+Math.floor(d/36e5)%24+" h · "+Math.floor(d/6e4)%60+" m · "+Math.floor(d/1e3)%60+" s"}
+$("units").onclick=function(e){var b=e.target.closest("button");if(!b)return;unit=b.dataset.u;[].forEach.call(this.querySelectorAll("button"),function(x){x.classList.toggle("sel",x===b)});tick()};
+tick();setInterval(tick,1000);
+
+/* 4 accordion */
+[].forEach.call(document.querySelectorAll(".acc>button"),function(b){b.onclick=function(){var p=b.parentNode,o=p.classList.contains("open");[].forEach.call(document.querySelectorAll(".acc"),function(a){a.classList.remove("open")});if(!o)p.classList.add("open")}});
+
+/* 5 guess */
+function val(n){var e=document.querySelector("input[name="+n+"]:checked");return e?e.value:""}
+function wt(){return parseFloat($("wt").value).toFixed(1)}
+function guess(){var g=val("g");$("gres").textContent=g?"Locked in: "+g+", "+wt()+" kg"+($("nmg").value.trim()?", “"+$("nmg").value.trim()+"”":"")+" ✨":"";sum()}
+$("wt").oninput=function(){$("wtv").textContent=wt()+" kg";guess()};
+$("gender").onchange=function(){var c=center(document.querySelector("#gender input:checked+span"));burst(c[0],c[1],val("g")==="Boy"?["💙","🧸","⭐"]:["💛","⭐","🌟"],10);guess()};
+$("nmg").oninput=guess;
+
+/* 6 poem */
+var P=["Tiny hands and tiny toes,<br>a heart that already glows.","We can’t wait to meet our treasure,<br>and your love is beyond measure.","Come and share this happy day,<br>with blessings, laughter, and cake on the way.","— Prajakta &amp; Manjunath 🌟"],pi=0;
+$("unfold").onclick=function(){var po=$("poem");if(pi>=P.length){po.innerHTML="";pi=0}var d=document.createElement("div");d.innerHTML=P[pi++];po.appendChild(d);var c=center(this);burst(c[0],c[1],["✨","🌟"],5);this.textContent=pi>=P.length?"Read again":"Tap to read on"};
+
+/* 7 gifts */
+function bring(){return[].map.call(document.querySelectorAll("#bring input:checked"),function(x){return x.value})}
+$("bring").onchange=function(e){var b=bring();$("bres").textContent=b.length?"You’re thinking of: "+b.join(", "):"";if(e.target.checked){var c=center(e.target.nextSibling);burst(c[0],c[1],["🎁","✨"],6)}sum()};
+
+/* 8 rsvp */
+function sum(){var s=[];if(val("g"))s.push("guess: "+val("g")+" "+wt()+" kg");var b=bring();if(b.length)s.push("bringing: "+b.join(", "));$("sum").textContent=s.length?"Also included: "+s.join(" · "):""}
+function build(){var nm=$("nm").value.trim();if(!nm){$("err").textContent="Please add your name first.";$("nm").focus();return null}$("err").textContent="";
+ var l=["Baby shower RSVP","Name: "+nm,"Attending: "+val("a"),"Guests: "+$("gs").value];
+ if($("dt").value.trim())l.push("Dietary: "+$("dt").value.trim());
+ if(val("g"))l.push("My guess: "+val("g")+", "+wt()+" kg");
+ if($("nmg").value.trim())l.push("Name idea: "+$("nmg").value.trim());
+ var b=bring();if(b.length)l.push("I’d like to bring: "+b.join(", "));
+ if($("ms").value.trim())l.push("Message: "+$("ms").value.trim());return l.join("\n")}
+function send(k){var m=build();if(!m)return;var e=encodeURIComponent,u;
+ if(k==="wa")u="https://wa.me/"+PHONE+"?text="+e(m);else if(k==="sms")u="sms:+"+PHONE+"?&body="+e(m);else u="mailto:"+MAIL+"?subject="+e("Baby shower RSVP – "+$("nm").value.trim())+"&body="+e(m);
+ var c=center($(k)),s=null;burst(c[0],c[1],["🎉","🌟","✨"],10);window.open(u,"_blank")}
+$("wa").onclick=function(){send("wa")};$("sms").onclick=function(){send("sms")};$("em").onclick=function(){send("em")};
+
+var DL=null;
+/* quiz */
+var Q=[
+{e:"👶💩🧷🙈",o:["Pizza party","Sleepy cat","Diaper change"],a:2,ok:"Yes! Daddy’s training starts now 😄",no:"Not quite. It’s a diaper change. Manjunath is practising."},
+{e:"🌙🍼😴❌",o:["Midnight feeding","Beach holiday","Yoga class"],a:0,ok:"Correct! Sleep is just a rumour now 😴",no:"Nope. It’s a midnight feeding. Say goodbye to sleep!"},
+{e:"🛒🧸👗🎁",o:["Grocery run","Moving house","Baby shopping spree"],a:2,ok:"Right! The wallet is already crying 💸",no:"Close, but it’s a baby shopping spree. The wallet cries."},
+{e:"🎂👶🎉⭐",o:["Office meeting","Baby shower","Marathon"],a:1,ok:"You got it. You’re at the right party! 🎉",no:"Hmm, it’s our baby shower. Please check the invite 😄"}],qi=0,qs=0,qa=false;
+function qz(){var b=$("qz");qa=false;
+ if(qi>=Q.length){var r=qs===4?"Baby Genius 👑":qs>=3?"Certified Baby Pro 🍼":qs>=2?"Rookie Parent 🧸":"Needs Diaper Training 😅";b.innerHTML="<div class='big'>"+qs+"/"+Q.length+"</div><div class='sub'>"+r+"</div><button class='btn' id='qr'>Play again</button>";$("qr").onclick=function(){qi=0;qs=0;qz()};return}
+ var q=Q[qi];b.innerHTML="<div class='qe'>"+q.e+"</div><p><b>"+(qi+1)+"/"+Q.length+"</b> · What’s this?</p><div class='pills'>"+q.o.map(function(t,i){return "<div class='pill'><button data-i='"+i+"'>"+t+"</button></div>"}).join("")+"</div><p id='qf' style='min-height:3em;font-weight:700'></p><div id='qx'></div>"}
+$("qz").onclick=function(e){var bt=e.target.closest("button[data-i]");if(!bt||qa)return;qa=true;var q=Q[qi],i=+bt.dataset.i,ok=i===q.a;if(ok)qs++;
+ [].forEach.call(this.querySelectorAll("button[data-i]"),function(x){x.classList.add(+x.dataset.i===q.a?"ok":"bad")});
+ $("qf").textContent=ok?q.ok:q.no;var c=center(bt);burst(c[0],c[1],ok?["⭐","✨","🎉"]:["😅","💧"],ok?10:4);
+ $("qx").innerHTML="<button class='btn' id='qn'>"+(qi===Q.length-1?"See my score":"Next")+"</button>";$("qn").onclick=function(){qi++;qz()}};
+qz();
+
+/* diaper dash */
+var dn=0,dtk=0,dgo=false,dtm=null,dbest=0;
+$("dtap").onclick=function(){
+ if(!dgo){dgo=true;dn=0;dtk=100;$("dmsg").textContent="";$("dcnt").textContent="0";
+  dtm=setInterval(function(){dtk--;$("dtime").textContent=(Math.max(0,dtk)/10).toFixed(1)+"s";if(dtk<=0){clearInterval(dtm);dgo=false;
+   if(dn>dbest)dbest=dn;var r=dn<25?"Sleepy Sloth 🦥":dn<40?"Quick Hands 👐":dn<55?"Speedy Diaper Pro 🏎️":"Legendary Parent 👑";
+   $("dmsg").textContent=dn+" taps: "+r;$("dbest").textContent="Your best: "+dbest+" · tap the baby to play again"}},100)}
+ dn++;$("dcnt").textContent=dn;var c=center(this);burst(c[0],c[1],["🧷","✨"],2)};
+
+/* oracle */
+var OR={f:["“Biryani!”","“Wi-Fi?”","“Mama” (obviously)","“Dada” (to keep the peace)","“More cake!”","“Fika?”"],
+d:["the snoring","the dance moves","the love for tea","the “I’ll just check my phone” habit","the cricket skills","the legendary patience (a little)"],
+m:["the beautiful smile","the “I’m always right” look","the superpower of finding lost things","the sparkle in the eyes","the love for sweets","the calm in every storm"],
+j:["Cricket captain 🏏","Astronaut chef 🚀","Professional cuddler 🤗","Prime Minister of naps 😴","Bollywood star 🎬","Fika champion ☕"]};
+function pk(a){return a[Math.floor(Math.random()*a.length)]}
+$("orb").onclick=function(){$("ora").innerHTML="<p>🗣️ First word: <b>"+pk(OR.f)+"</b></p><p>👨 From Dad: <b>"+pk(OR.d)+"</b></p><p>👩 From Mum: <b>"+pk(OR.m)+"</b></p><p>💼 Future job: <b>"+pk(OR.j)+"</b></p><p class='sm'>Arrival forecast: 100% chance of cuteness</p>";var c=center(this);burst(c[0],c[1],["🔮","✨","⭐","🌟"],12)};
+
+/* photo booth */
+var PH=null,ST=[],cv=document.createElement("canvas");cv.width=600;cv.height=760;
+function draw(){var c=cv.getContext("2d"),W=600,H=760,x=50,y=50,w=500,h=560;
+ var g=c.createLinearGradient(0,0,W,H);g.addColorStop(0,"#fff3c4");g.addColorStop(.5,"#f3d27a");g.addColorStop(1,"#c9a227");c.fillStyle=g;c.fillRect(0,0,W,H);
+ c.save();c.beginPath();c.rect(x,y,w,h);c.clip();
+ if(PH){var s=Math.max(w/PH.width,h/PH.height),iw=PH.width*s,ih=PH.height*s;c.drawImage(PH,x+(w-iw)/2,y+(h-ih)/2,iw,ih)}
+ else{c.fillStyle="#fff8e4";c.fillRect(x,y,w,h);c.textAlign="center";c.textBaseline="middle";c.font="120px serif";c.fillStyle="#000";c.fillText("📷",W/2,y+h/2-30);c.font="32px Georgia,serif";c.fillStyle="#8a6f3a";c.fillText("Your photo goes here",W/2,y+h/2+70)}
+ c.restore();c.lineWidth=8;c.strokeStyle="#b8860b";c.strokeRect(x,y,w,h);c.lineWidth=2;c.strokeStyle="#fff3c4";c.strokeRect(x+10,y+10,w-20,h-20);
+ [[x,y],[x+w,y],[x,y+h],[x+w,y+h]].forEach(function(p){c.fillStyle="#b8860b";c.beginPath();c.arc(p[0],p[1],15,0,7);c.fill();c.fillStyle="#fff3c4";c.beginPath();c.arc(p[0],p[1],6,0,7);c.fill()});
+ c.textAlign="center";c.textBaseline="middle";c.font="64px serif";ST.forEach(function(s){c.fillText(s.e,s.x,s.y)});
+ c.fillStyle="#4a3510";c.font="italic 700 40px Georgia,serif";c.fillText("Baby Shower",W/2,662);c.font="26px Georgia,serif";c.fillText("Prajakta & Manjunath · 31 Dec 2026",W/2,712);
+ $("out").src=cv.toDataURL("image/jpeg",.92)}
+draw();
+$("ph").onchange=function(){var f=this.files&&this.files[0];if(!f)return;var im=new Image(),u=URL.createObjectURL(f);im.onload=function(){PH=im;draw();$("pmsg").textContent="Looking good! Add stickers, then share."};im.onerror=function(){$("pmsg").textContent="Sorry, that photo couldn’t be opened. Try another one."};im.src=u};
+$("stk").onclick=function(e){var b=e.target.closest("button");if(!b)return;ST.push({e:b.dataset.e,x:110+Math.random()*380,y:110+Math.random()*450});draw()};
+$("undo").onclick=function(){ST.pop();draw()};
+$("share").onclick=function(){cv.toBlob(function(b){var f=new File([b],"baby-shower-photo.jpg",{type:"image/jpeg"});
+ if(navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f],title:"Baby shower photo",text:"For Prajakta & Manjunath 💛"}).catch(function(){})}
+ else if(DL){DL.save({filename:"baby-shower-photo.jpg",data:b}).catch(function(){});$("pmsg").textContent="Saved! Send it to Manjunath on WhatsApp 💛"}
+ else $("pmsg").textContent="Press and hold the picture to save it, then send it to Manjunath."},"image/jpeg",.92)};
+
+/* music: gentle Raga Bhoopali lullaby with a tanpura drone, made in the browser */
+var AC=null,bus,want=false,nt=0,dnt=0,bi=0,dk=0,spb=60/72,SC=[261.63,293.66,329.63,392,440],
+MEL=[[2,1],[3,1],[4,1],[3,1],[2,1],[1,.5],[0,.5],[1,1],[2,1],[3,1],[4,1],[5,1],[4,1],[3,1],[2,1],[1,1],[0,1],[5,1.5],[6,.5],[7,1],[6,1],[5,1],[4,1],[3,2],[4,1],[3,.5],[2,.5],[3,1],[4,1],[3,1],[2,1],[1,1],[0,1]],DRN=[196,261.63,261.63,130.81];
+function fq(i){return SC[i%5]*Math.pow(2,Math.floor(i/5))}
+function note(f,t,d,g,ty){var o=AC.createOscillator(),o2=AC.createOscillator(),e=AC.createGain(),h=AC.createGain();o.type=ty;o2.type="sine";o.frequency.value=f;o2.frequency.value=f*2;h.gain.value=.25;
+ e.gain.setValueAtTime(0,t);e.gain.linearRampToValueAtTime(g,t+.012);e.gain.exponentialRampToValueAtTime(.0008,t+d+1.4);o.connect(e);o2.connect(h);h.connect(e);e.connect(bus);o.start(t);o2.start(t);o.stop(t+d+1.5);o2.stop(t+d+1.5)}
+function sched(){if(!AC||AC.state!=="running")return;var lim=AC.currentTime+.6;
+ while(nt<lim){var n=MEL[bi];note(fq(n[0]),nt,n[1]*spb,.17,"triangle");nt+=n[1]*spb;bi=(bi+1)%MEL.length}
+ while(dnt<lim){note(DRN[dk%4],dnt,spb*1.5,.07,"sawtooth");dk++;dnt+=spb}}
+function initAudio(){AC=new(window.AudioContext||window.webkitAudioContext)();var m=AC.createGain();m.gain.value=.7;m.connect(AC.destination);
+ bus=AC.createGain();var lp=AC.createBiquadFilter();lp.type="lowpass";lp.frequency.value=2600;bus.connect(lp);lp.connect(m);
+ var d=AC.createDelay(1);d.delayTime.value=.37;var fb=AC.createGain();fb.gain.value=.38;var dl=AC.createBiquadFilter();dl.type="lowpass";dl.frequency.value=1800;
+ lp.connect(d);d.connect(dl);dl.connect(fb);fb.connect(d);dl.connect(m);nt=dnt=AC.currentTime+.25;setInterval(sched,120)}
+function music(on){if(on===undefined)on=!want;
+ if(on){if(!AC){try{initAudio()}catch(e){return}}AC.resume();want=true}else{if(AC)AC.suspend();want=false}
+ $("mus").textContent=on?"🔊":"🔇";$("mus").style.animation=on?"none":""}
+$("mus").onclick=function(){music()};
+document.addEventListener("visibilitychange",function(){if(!AC||!want)return;if(document.hidden)AC.suspend();else AC.resume()});
+
+/* .ics */
+var ICS="BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//BabyShower//EN\r\nBEGIN:VEVENT\r\nUID:babyshower-2026@invite\r\nDTSTAMP:20261203T000000Z\r\nDTSTART:20261231T140000Z\r\nDTEND:20261231T160000Z\r\nSUMMARY:Baby Shower – Prajakta & Manjunath\r\nLOCATION:Skogvaktarvägen 2\\, Saltskog centrum\\, Södertälje\r\nEND:VEVENT\r\nEND:VCALENDAR\r\n";
+if(window.claude&&claude.use){claude.use("downloads").then(function(dl){if(!dl)return;DL=dl;$("ics").hidden=false;$("ics").onclick=function(){try{dl.save({filename:"baby-shower.ics",data:new Blob([ICS],{type:"text/calendar"})}).catch(function(){})}catch(e){}}}).catch(function(){})}
+upd();
+})();
+</script>
+</body>
+</html>
